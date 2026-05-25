@@ -1,0 +1,18 @@
+type: http_request
+model: http_request
+id: rq_EdTMEP46WZ
+createdAt: 2026-05-15T16:00:42.292961100
+updatedAt: 2026-05-15T16:00:51.371891100
+workspaceId: wk_Jo3BkTS4pU
+folderId: fl_xnA6iHovvJ
+authentication: {}
+authenticationType: null
+body: {}
+bodyType: null
+description: ''
+headers: []
+method: GET
+name: ''
+sortPriority: -1778860842289.0
+url: ${[ BASE_URL ]}${[ API_V1 ]}/categories
+urlParameters: []

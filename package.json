@@ -1,0 +1,24 @@
+{
+  "name": "fidusia",
+  "private": true,
+  "scripts": {
+    "dev": "bun x turbo dev",
+    "build": "bun x turbo build",
+    "lint": "bun x turbo lint",
+    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+  },
+  "devDependencies": {
+    "turbo": "^2.9.12",
+    "prettier": "^3.0.0",
+    "typescript": "^5.0.0",
+    "ajv": "^8.18.0"
+  },
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "overrides": {
+    "signal-exit": "^3.0.7"
+  },
+  "packageManager": "bun@1.1.0"
+}

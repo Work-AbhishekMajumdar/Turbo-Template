@@ -1,0 +1,41 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+enum UserRole {
+  ADMIN
+  USER
+  MANAGER
+}
+
+enum UserSource {
+  WEBSITE
+}
+
+model User {
+  id         String  @id @default(uuid()) @db.Uuid
+  name       String
+  email      String? @unique
+  phone      String? @unique
+  isVerified Boolean @default(false) @map("is_verified")
+  password   String
+  avatar     String?
+
+  metaData         Json? @default("{}") @map("meta_data")
+  registrationMeta Json? @default("{}") @map("registration_meta")
+
+  source UserSource @default(WEBSITE)
+  role   UserRole   @default(USER)
+
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  @@map("users")
+}

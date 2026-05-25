@@ -1,0 +1,214 @@
+@import "tailwindcss";
+@plugin "tailwindcss-animate";
+
+@source "../../../packages/ui/src/components";
+
+@import "@repo/ui/globals.css";
+
+@theme inline {
+  --color-background: hsl(var(--background));
+  --color-foreground: hsl(var(--foreground));
+  --color-card: hsl(var(--card));
+  --color-card-foreground: hsl(var(--card-foreground));
+  --color-popover: hsl(var(--popover));
+  --color-popover-foreground: hsl(var(--popover-foreground));
+  --color-primary: hsl(var(--primary));
+  --color-primary-foreground: hsl(var(--primary-foreground));
+  --color-secondary: hsl(var(--secondary));
+  --color-secondary-foreground: hsl(var(--secondary-foreground));
+  --color-muted: hsl(var(--muted));
+  --color-muted-foreground: hsl(var(--muted-foreground));
+  --color-accent: hsl(var(--accent));
+  --color-accent-foreground: hsl(var(--accent-foreground));
+  --color-destructive: hsl(var(--destructive));
+  --color-destructive-foreground: hsl(var(--destructive-foreground));
+  --color-border: hsl(var(--border));
+  --color-input: hsl(var(--input));
+  --color-ring: hsl(var(--ring));
+  --radius-lg: var(--radius);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-sm: calc(var(--radius) - 4px);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+  --color-sidebar: hsl(var(--sidebar));
+  --color-sidebar-foreground: hsl(var(--sidebar-foreground));
+  --color-sidebar-primary: hsl(var(--sidebar-primary));
+  --color-sidebar-primary-foreground: hsl(var(--sidebar-primary-foreground));
+  --color-sidebar-accent: hsl(var(--sidebar-accent));
+  --color-sidebar-accent-foreground: hsl(var(--sidebar-accent-foreground));
+  --color-sidebar-border: hsl(var(--sidebar-border));
+  --color-sidebar-ring: hsl(var(--sidebar-ring));
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer utilities {
+  .fidusia-aurora {
+    animation: fidusia-aurora 6s ease-in-out infinite alternate;
+    filter: blur(2px);
+    transform: scale(1.12);
+  }
+
+  .fidusia-orb {
+    position: absolute;
+    width: 22rem;
+    height: 22rem;
+    border-radius: 9999px;
+    filter: blur(64px);
+    opacity: 0.34;
+    mix-blend-mode: screen;
+    will-change: transform, opacity;
+  }
+
+  .fidusia-orb-cyan {
+    top: 16%;
+    left: 18%;
+    background: rgba(34, 211, 238, 0.42);
+    animation: fidusia-orb-cyan 11s ease-in-out infinite;
+  }
+
+  .fidusia-orb-blue {
+    right: 16%;
+    bottom: 14%;
+    background: rgba(59, 130, 246, 0.36);
+    animation: fidusia-orb-blue 13s ease-in-out infinite;
+  }
+
+  .fidusia-orb-teal {
+    top: 52%;
+    left: 48%;
+    width: 16rem;
+    height: 16rem;
+    background: rgba(20, 184, 166, 0.3);
+    animation: fidusia-orb-teal 9s ease-in-out infinite;
+  }
+
+  .fidusia-neon {
+    animation: fidusia-neon 1.9s ease-in-out infinite;
+  }
+}
+
+@keyframes fidusia-aurora {
+  0% {
+    opacity: 0.62;
+    transform: scale(1.12) translate3d(-4%, -3%, 0);
+  }
+
+  50% {
+    opacity: 1;
+    transform: scale(1.22) translate3d(3%, 4%, 0);
+  }
+
+  100% {
+    opacity: 0.76;
+    transform: scale(1.16) translate3d(5%, -3%, 0);
+  }
+}
+
+@keyframes fidusia-orb-cyan {
+  0% {
+    opacity: 0.22;
+    transform: translate3d(-22%, -14%, 0) scale(0.85);
+  }
+
+  28% {
+    opacity: 0.42;
+    transform: translate3d(18%, -32%, 0) scale(1.04);
+  }
+
+  54% {
+    opacity: 0.3;
+    transform: translate3d(36%, 20%, 0) scale(0.92);
+  }
+
+  78% {
+    opacity: 0.5;
+    transform: translate3d(-8%, 30%, 0) scale(1.12);
+  }
+
+  100% {
+    opacity: 0.24;
+    transform: translate3d(-22%, -14%, 0) scale(0.85);
+  }
+}
+
+@keyframes fidusia-orb-blue {
+  0% {
+    opacity: 0.2;
+    transform: translate3d(18%, 18%, 0) scale(0.9);
+  }
+
+  24% {
+    opacity: 0.38;
+    transform: translate3d(-14%, 28%, 0) scale(1.05);
+  }
+
+  51% {
+    opacity: 0.26;
+    transform: translate3d(-34%, -12%, 0) scale(0.96);
+  }
+
+  73% {
+    opacity: 0.46;
+    transform: translate3d(8%, -34%, 0) scale(1.12);
+  }
+
+  100% {
+    opacity: 0.22;
+    transform: translate3d(18%, 18%, 0) scale(0.9);
+  }
+}
+
+@keyframes fidusia-orb-teal {
+  0% {
+    opacity: 0.14;
+    transform: translate3d(-50%, -50%, 0) scale(0.8);
+  }
+
+  31% {
+    opacity: 0.34;
+    transform: translate3d(-72%, -24%, 0) scale(1.08);
+  }
+
+  59% {
+    opacity: 0.2;
+    transform: translate3d(-28%, -72%, 0) scale(0.88);
+  }
+
+  84% {
+    opacity: 0.4;
+    transform: translate3d(-18%, -34%, 0) scale(1.18);
+  }
+
+  100% {
+    opacity: 0.16;
+    transform: translate3d(-50%, -50%, 0) scale(0.8);
+  }
+}
+
+@keyframes fidusia-neon {
+  0%,
+  100% {
+    text-shadow:
+      0 0 10px rgba(103, 232, 249, 0.75),
+      0 0 28px rgba(34, 211, 238, 0.5),
+      0 0 54px rgba(59, 130, 246, 0.28);
+    transform: scale(1);
+  }
+
+  50% {
+    text-shadow:
+      0 0 16px rgba(165, 243, 252, 1),
+      0 0 42px rgba(34, 211, 238, 0.72),
+      0 0 78px rgba(59, 130, 246, 0.42);
+    transform: scale(1.025);
+  }
+}

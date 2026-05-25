@@ -1,0 +1,15 @@
+type: workspace
+model: workspace
+id: wk_Jo3BkTS4pU
+createdAt: 2026-05-11T21:11:18.968896800
+updatedAt: 2026-05-11T21:11:18.968897600
+authentication: {}
+authenticationType: null
+description: ''
+headers: []
+name: Fidusia
+encryptionKeyChallenge: null
+settingValidateCertificates: true
+settingFollowRedirects: true
+settingRequestTimeout: 0
+settingDnsOverrides: []

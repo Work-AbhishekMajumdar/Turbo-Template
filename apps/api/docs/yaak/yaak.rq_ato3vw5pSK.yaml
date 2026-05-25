@@ -1,0 +1,27 @@
+type: http_request
+model: http_request
+id: rq_ato3vw5pSK
+createdAt: 2026-05-14T21:19:53.429209
+updatedAt: 2026-05-14T21:20:18.755466400
+workspaceId: wk_Jo3BkTS4pU
+folderId: fl_RFtsxgWJDp
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {
+           "phoneNumber": "1234567890",
+           "password": "Admin@123"
+         }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+method: POST
+name: Login
+sortPriority: -1778618388958.0
+url: ${[ BASE_URL ]}${[ API_V1 ]}/auth/login
+urlParameters: []

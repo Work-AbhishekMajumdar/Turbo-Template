@@ -1,0 +1,28 @@
+type: http_request
+model: http_request
+id: rq_RyrteeuZcY
+createdAt: 2026-05-12T20:40:08.394511500
+updatedAt: 2026-05-12T21:40:05.962047600
+workspaceId: wk_Jo3BkTS4pU
+folderId: fl_RFtsxgWJDp
+authentication: {}
+authenticationType: null
+body:
+  text: |-
+    {"name":"Abhishek",
+    "phoneNumber":"+917455069625",
+      "password":"password123",
+    "email":"dev.abhishekmajumdar@gmail.com"
+    }
+bodyType: application/json
+description: ''
+headers:
+- enabled: true
+  name: Content-Type
+  value: application/json
+  id: null
+method: POST
+name: Sign In
+sortPriority: -1778618388958.0
+url: http://localhost:7000/api/v1/auth/sign-up
+urlParameters: []
